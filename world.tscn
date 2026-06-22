@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://b0wtbebigf3lf"]
+
+[ext_resource type="Script" uid="uid://bwilq31wxs7vm" path="res://map_manager.gd" id="1_fj7yv"]
+[ext_resource type="PackedScene" uid="uid://182hdqirsi56" path="res://player.tscn" id="2_tlwt5"]
+
+[node name="World" type="Node2D" unique_id=860861974]
+script = ExtResource("1_fj7yv")
+
+[node name="Player" parent="." unique_id=1286530264 instance=ExtResource("2_tlwt5")]
+
+[editable path="Player"]
